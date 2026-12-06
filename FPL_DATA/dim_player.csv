@@ -462,7 +462,7 @@ player_id,full_name,web_name,player_name,photo_url
 737,James Ward Prowse,Ward-Prowse,J. Prowse,
 739,Jamie Bowden,Bowden,Bowden,
 740,Jamie Donley,Donley,Donley,
-741,Jamie McDonnell,McDonnell,McDonnell,
+741,Jamie McDonnell,McDonnell,J. McDonnell,
 742,Jamie Shackleton,Shackleton,Shackleton,
 743,Jamie Vardy,Vardy,Vardy,
 744,Jan Bednarek,Bednarek,Bednarek,
@@ -660,7 +660,6 @@ player_id,full_name,web_name,player_name,photo_url
 1045,Lukas Rupp,Rupp,Rupp,
 1047,Luke Ayling,Ayling,Ayling,
 1048,Luke Berry,Berry,Berry,
-1049,Luke Chambers,Chambers,L. Chambers,
 1050,Luke Cundle,Cundle,Cundle,
 1051,Luke Freeman,Freeman,Freeman,
 1053,Luke Mbete Tabu,Mbete,Mbete,
@@ -1961,6 +1960,7 @@ player_id,full_name,web_name,player_name,photo_url
 618,Harvey Elliott,Elliott,Elliott,https://resources.premierleague.com/premierleague25/photos/players/110x140/444884.png
 2104,Ronald Araujo,Araujo,Araujo,https://resources.premierleague.com/premierleague25/photos/players/110x140/445087.png
 2133,Bradley Barcola,Barcola,Barcola,https://resources.premierleague.com/premierleague25/photos/players/110x140/482616.png
+1049,Luke Chambers,Chambers,L. Chambers,https://resources.premierleague.com/premierleague25/photos/players/110x140/462491.png
 476,Enzo Fernández,Enzo,Enzo,https://resources.premierleague.com/premierleague25/photos/players/110x140/448047.png
 644,Iliman Ndiaye,Ndiaye,I. Ndiaye,https://resources.premierleague.com/premierleague25/photos/players/110x140/440993.png
 1899,Gianluigi Donnarumma,Donnarumma,Donnarumma,https://resources.premierleague.com/premierleague25/photos/players/110x140/204936.png
@@ -2092,6 +2092,7 @@ player_id,full_name,web_name,player_name,photo_url
 2113,Xaver Schlager,Schlager,Schlager,https://resources.premierleague.com/premierleague25/photos/players/110x140/204561.png
 2114,Ousmane Diomande,Diomande,Diomande,https://resources.premierleague.com/premierleague25/photos/players/110x140/568420.png
 1559,Steven Benda,Benda,Benda,https://resources.premierleague.com/premierleague25/photos/players/110x140/428971.png
+2169,Grady McDonnell,McDonnell,G. McDonnell,https://resources.premierleague.com/premierleague25/photos/players/110x140/595085.png
 745,Jan Paul van Hecke,Van Hecke,Van Hecke,https://resources.premierleague.com/premierleague25/photos/players/110x140/469142.png
 1644,Tosin Adarabioyo,Tosin,Tosin,https://resources.premierleague.com/premierleague25/photos/players/110x140/109646.png
 1324,Omar Marmoush,Marmoush,Marmoush,https://resources.premierleague.com/premierleague25/photos/players/110x140/438234.png
