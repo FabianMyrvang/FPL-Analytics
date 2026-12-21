@@ -2589,6 +2589,11 @@ player_id,fixture_order,gw_id,opponent,is_home,difficulty
 1974,3,202619,HUL,True,3
 1974,4,202620,LIV,True,4
 1974,5,202621,che,False,4
+1975,1,202617,eve,False,3
+1975,2,202618,mun,False,3
+1975,3,202619,HUL,True,3
+1975,4,202620,LIV,True,4
+1975,5,202621,che,False,4
 1978,1,202617,ful,False,2
 1978,2,202618,tot,False,3
 1978,3,202619,MUN,True,2
@@ -3414,3 +3419,13 @@ player_id,fixture_order,gw_id,opponent,is_home,difficulty
 2172,3,202619,bha,False,4
 2172,4,202620,NEW,True,3
 2172,5,202621,avl,False,3
+2173,1,202617,ARS,True,4
+2173,2,202618,BOU,True,3
+2173,3,202619,bre,False,4
+2173,4,202620,CHE,True,3
+2173,5,202621,liv,False,4
+2174,1,202617,NFO,True,2
+2174,2,202618,SUN,True,2
+2174,3,202619,bha,False,4
+2174,4,202620,NEW,True,3
+2174,5,202621,avl,False,3
